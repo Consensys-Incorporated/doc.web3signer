@@ -445,6 +445,25 @@ h4 {
   top: 2px;
 }
 
+/* Markdown lists in a schema property description. The theme removes list
+   markers and indentation from every list in the schema panel, because the
+   schema tree is itself built from lists. */
+.openapi-schema__list-item > div > ul,
+.openapi-schema__list-item > div > ol {
+  margin: 0.25rem 0;
+  padding-left: 1.25rem;
+}
+
+.openapi-schema__list-item > div > ul > li {
+  padding-top: 2px;
+  list-style: disc;
+}
+
+.openapi-schema__list-item > div > ol > li {
+  padding-top: 2px;
+  list-style: decimal;
+}
+
 .openapi-response-content-type {
   display: flex;
   align-items: center;
