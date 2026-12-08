@@ -70,7 +70,7 @@
   "overrides": {
     "serialize-javascript": "7.1.3",
     "@typescript-eslint/typescript-estree@6.21.0": {
-      "minimatch": "9.0.9"
+      "minimatch": "11.0.11"
     },
     "sockjs": {
       "uuid": "11.1.1"
@@ -82,6 +82,10 @@
     },
     "postman-collection": {
       "uuid": "11.1.1"
+    },
+    "websocket-driver": "0.8.3",
+    "docusaurus-plugin-llms": {
+      "minimatch": "11.0.11"
     }
   },
   "browserslist": {
