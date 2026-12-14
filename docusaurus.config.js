@@ -76,7 +76,7 @@ const config = {
           showLastUpdateAuthor: false,
           showLastUpdateTime: false,
           includeCurrentVersion: true,
-          lastVersion: "26.10.2",
+          lastVersion: "26.12.0",
           versions: {
             //defaults to the ./docs folder
             // using 'development' instead of 'next' as path
@@ -85,8 +85,8 @@ const config = {
               path: "development",
             },
             //the last stable release in the versioned_docs/version-1.0
-            "26.10.2": {
-              label: "stable (26.10.2)",
+            "26.12.0": {
+              label: "stable (26.12.0)",
             },
           },
         },
